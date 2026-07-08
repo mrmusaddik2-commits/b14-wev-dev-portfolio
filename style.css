@@ -1,0 +1,274 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Open Sans", sans-serif;
+}
+img{
+    max-width: 100%;
+}
+/*common-style*/
+.common-btn{
+    background-color: #fd6e0aFF;
+    padding: 6px 15px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.outline-btn{
+    background-color: white;
+    padding: 6px 15px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 10px;
+    color: #fd6e0aFF;
+    border: 1px solid #fd6e0aFF;
+    cursor: pointer;
+}
+.btn{
+    background-color: #fd6e0aFF;
+    padding: 6px 15px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-left: 515px;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0px;
+    
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+nav ul li a{
+    text-decoration: none;
+}
+.logo{
+    font-weight: bold;
+    font-size: 32px;
+}
+.logo-r{
+    color: #fd6e0aFF;
+    font-family: ;
+}
+.hero-parent-root{
+    background-color: rgb(255, 227, 175);
+}
+.hero-parents {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero-left h2{
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+.hero-left-p1{
+    font-size: 28px;
+    font-weight: 700;
+}
+.hero-left-btn-parent{
+    margin-top: 12px;
+}
+
+
+/*about us css*/
+
+.about-parent{
+    background-color:  rgb(255, 227, 175);
+    margin: 150px auto;
+    padding: 75px;
+    text-align: center;
+}
+.about-parent p{
+    margin: 10px 0px;
+}
+.about-box-parent{
+    display: flex;
+    justify-content: space-between;
+   gap: 8px;
+}
+/*what i do section*/
+
+.what-i-do-parent{
+    margin: 150px auto;
+    text-align: center;
+}
+.what-i-do-card-container{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.what-i-do-card-container .what-i-do{
+    background-color: rgb(238, 255, 255);
+    box-shadow: 1px 1px 40px rgb(214, 209, 209);
+   padding: 20px;
+   border-radius: 10px;
+   text-align: left;
+   height: 400px;
+}
+.what-i-do-card-container .what-i-do p{
+    color: #757575;
+    font-size: 21px;
+}
+.what-i-do-card-container .what-i-do h2{
+    margin: 10px 0;
+    font-size: 25px;
+}
+.h2{
+    font-size: 35px;
+    margin: 10px 0;
+}
+
+/*what i do sectionclosed*/
+
+/*gellery section start*/
+
+.my-amazing-parent{
+    text-align: center;
+}
+.my-amazing-parent h1{
+    margin-top: 150px;
+}
+.gellary{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 12px;
+    grid-auto-rows: 250px;
+    grid-template-areas:
+    "one two three"
+    "four two six"
+    "four five six"
+     ;
+}
+.gellary img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.box1{
+    grid-area: one;
+}
+.box2{
+     grid-area: two;
+}
+.box3{
+     grid-area: three;
+}
+.box4{
+     grid-area: four;
+}
+.box5{
+     grid-area: five;
+}
+.box6{
+     grid-area: six;
+}
+/*gellery section end*/
+
+/*summery section start*/
+
+.summery-sec h2{
+    text-align: center;
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+.summery-container1{
+   display: grid;
+   grid-template-columns: repeat(2,1fr);
+  
+   gap: 30px;
+   
+}
+.summery-container1 .summery-items{
+    margin: 20px ;
+    padding: 20px;
+    background-color: #f8f4f4;
+    border-radius: 30px;
+    box-shadow: 1px 1px 50px rgb(207, 203, 203);
+}
+.headline{
+    margin-left: 40px;
+}
+.sheadline{
+    margin-bottom: 10px;
+}
+/*summery section end */
+
+
+/*footer section start*/
+
+.footer-parent{
+    margin-top: 150px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    padding-top: 100px;
+     padding-bottom: 100px;
+    
+}
+.footer-root{
+    background-color: rgb(255, 239, 209);;
+}
+form h1{
+    margin-bottom: 20px;
+}
+form input{
+    width: 500px;
+    height: 50px;
+    margin: 10px;
+    border: none;
+    outline: none;
+    background-color: rgb(255, 255, 254);
+    border-radius: 10px;
+    padding: 10px;
+}
+form textarea{
+    width: 500px;
+    height: 200px;
+    outline: none;
+    border: none;
+     padding: 10px;
+     border-radius: 10px;
+     margin-top: 10px;
+}
+.left{
+    text-align: left;
+}
+div h1{
+    margin-bottom: 20px;
+}
+.btn2{
+    background-color: #fd6e0aFF;
+    padding: 6px 15px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 3px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 10px;
+    margin-right: 420px;
+}
